@@ -25,6 +25,7 @@ export const projects = [
     role: '第一完成人 / 项目负责人',
     result: '完整实证成稿与跨语言审稿复现包',
     tags: ['多时点 DID', '专利共现网络', '广义随机森林', '整数规划'],
+    repoNote: '跨语言审稿复现包（Stata / Python / R）现托管于 GitHub 私有仓库，待大创结项及论文审稿完成后统一开源；同行评审可通过正式渠道获取。',
     description: '以中国金融科技创新监管试点为准自然实验，基于 2015–2024 年 A 股上市公司面板，检验适应性金融监管如何经由长期融资与风险承担两条路径支撑企业开展长周期 AI 研发，并构建兼顾创新溢出与金融风险传导的城市空间配置优化框架。',
     image: ['sandbox-parallel.webp', '金融科技监管沙盒对企业 AI 突破式创新影响的平行趋势检验图（事前联合检验 p=0.3213）', 1400, 1018],
     imageMode: 'chart',
@@ -64,6 +65,9 @@ export const projects = [
     role: '核心成员（全链路数据处理与测度构建）',
     result: '核心论文获《经济评论》（CSSCI）录用',
     tags: ['专利引用网络', 'CD/KI 指数', '305 城数据库', 'CSSCI 录用'],
+    links: [
+      { label: '查看 GitHub 专利测度源码（CD / KI / PageRank）', url: 'https://github.com/WU-rxj/patent-innovation-metrics', primary: true },
+    ],
     description: '围绕国家新一代人工智能创新发展试验区政策，构建覆盖全国 305 个地级市与 4,270 家上市公司的双层面 AI 突破式创新数据库，以专利引用网络测度颠覆性与核心技术攻坚能力。',
     statVisual: {
       eyebrow: '省级大创 · 期刊录用',
@@ -96,6 +100,9 @@ export const projects = [
     role: '核心成员（实证分析负责 / 论文共同作者）',
     result: '入选第 4 期香樟数智经济学 Seminar（苏州）· “数智新声”优秀论文',
     tags: ['NetworkX 有向图', 'LLM 语义分类', 'CS-DID', '香樟 Seminar 入选'],
+    links: [
+      { label: '查看 GitHub 专利测度与网络脚本', url: 'https://github.com/WU-rxj/patent-innovation-metrics', primary: false },
+    ],
     description: '基于 2005–2023 年中国 A 股上市公司专利转让记录构建年度加权有向技术交易网络，结合大语言模型专利文本向量化区分探索性与利用性创新，运用面板固定效应与 CS-DID 检验网络中心度的因果影响。',
     facts: [
       ['香樟 Seminar', '2026.04 入选第 4 期香樟数智经济学 Seminar（学院官网实名公示）'],
@@ -126,6 +133,9 @@ export const projects = [
     role: '核心参赛队员（3 人队：沈博文、任夏君、张凯文）',
     result: 'Honorable Mention（国际二等奖）',
     tags: ['Plackett–Luce 模型', '遗传算法', '5,000 次蒙特卡洛', '动态权重'],
+    links: [
+      { label: '查看 GitHub 2026 美赛代码与 26 页论文', url: 'https://github.com/WU-rxj/mathematical-modeling-portfolio/tree/main/MCM-2026-DWTS-Voting', primary: true },
+    ],
     description: '利用《Dancing with the Stars》34 季历史比赛记录，在真实观众票数未公开的约束下反推潜在投票分布，评估不同赛制规则的公平性偏差，并设计随赛程演进的动态评委加权方案。',
     image: ['voting.webp', '2026 美赛论文提出的动态渐进加权赛制图：评委权重随比赛周次从 40% 线性递增至 80%', 1172, 716],
     imageMode: 'chart',
@@ -160,6 +170,9 @@ export const projects = [
     role: '核心参赛队员（3 人队：沈博文、张凯文、任夏君）',
     result: '江苏赛区一等奖',
     tags: ['混合效应回归', 'BMI 亚组聚类', '达标时点预测', '相关性诊断'],
+    links: [
+      { label: '查看 GitHub 2025 国赛 18 份源码与 18 张图', url: 'https://github.com/WU-rxj/mathematical-modeling-portfolio/tree/main/CUMCM-2025-NIPT', primary: true },
+    ],
     description: '针对无创产前检测数据中存在重复观测、个体体质差异与测量误差的实际问题，构建涵盖回归建模、群体聚类、最佳检测时点优化与异常判别的统计分析流水线。',
     image: ['mcm25-bmi.webp', '2025 全国大学生数学建模竞赛论文中的分 BMI 亚组回归拟合与达标趋势图', 1500, 1122],
     imageMode: 'chart',
@@ -385,6 +398,10 @@ export const projects = [
     role: '实践队长 / 报告主笔',
     result: '第二届数智经济实践调研大赛特等奖（41 支队第 1）',
     tags: ['多案例比较', 'TOE 扩展框架', '20 项评测指标', '交互式看板'],
+    links: [
+      { label: '在线体验交互式数据看板', url: '../sunan-dashboard.html', primary: true },
+      { label: '查看 GitHub 看板源码与长图/建议书', url: 'https://github.com/WU-rxj/sunan-manufacturing-digital-survey', primary: false },
+    ],
     description: '带队走访苏州、常州、无锡 17 家制造及工业数字服务企业与 3 家公共服务机构，结合 51 份规上企业问卷，在 TOE 扩展框架下提炼四类转型模式及其经济与组织适用边界，获学院官微特等奖首篇专访报道。',
     image: ['field.webp', '实地走访苏南制造标杆企业拍摄的数字工厂监控指挥中心', 1500, 844],
     imageMode: 'photo',

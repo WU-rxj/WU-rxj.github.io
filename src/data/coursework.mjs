@@ -9,6 +9,9 @@ export const courseworkProjects = [
     role: '小组第一署名 / 建模与执笔',
     result: '课程报告与可复现分析代码',
     tags: ['GARCH–Copula', '市场模型滤波', '区块 Bootstrap', '尾部相依'],
+    links: [
+      { label: '查看 GitHub 完整 8 步脚本与图表', url: 'https://github.com/WU-rxj/quant-and-network-finance/tree/main/digital-stock-dependence', primary: true },
+    ],
     description: '基于 2023–2025 年 727 个交易日、482 只互不重叠 A 股样本，练习单因子市场滤波与 GARCH–Copula 尾部相依检验，分析数字经济与传统实体板块在剔除大盘共同波动后的相关性变化。',
     image: ['dependence-rolling.webp', '数字经济概念股与传统实体、金融板块 60 日与 120 日滚动相关系数演变图（2023–2025）', 1500, 750],
     imageMode: 'chart',
@@ -42,6 +45,9 @@ export const courseworkProjects = [
     role: '小组建模与汇报主讲',
     result: '三轮迭代，验证集与课程榜单 ROC-AUC 达 0.70+',
     tags: ['经济关联网络', '双层排序框架', '分段岭回归', '消融检验'],
+    links: [
+      { label: '查看 GitHub 特征工程与消融代码', url: 'https://github.com/WU-rxj/quant-and-network-finance/tree/main/stock-network-prediction', primary: true },
+    ],
     description: '围绕课程提供的股票量价面板与三类经济关联网络数据，复盘全样本 ROC-AUC 评分结构，将模型从常规树模型集成迭代为“跨日市场状态 + 同日个股排序”双层框架。',
     facts: [
       ['三类经济网络', '共同大股东 / 同行业 / 共同分析师日度动态加权网络'],

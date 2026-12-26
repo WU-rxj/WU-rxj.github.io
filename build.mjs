@@ -115,6 +115,7 @@ function renderLayout({ title, description, active, body, prefix = '', scripts =
         <a href="${prefix}education.html">成绩与荣誉</a>
         <a href="${prefix}timeline.html">成长脉络</a>
         <a href="${prefix}coursework.html">课程习作归档</a>
+        <a href="https://github.com/WU-rxj" target="_blank" rel="noopener noreferrer">GitHub 代码库 ↗</a>
         <a href="#top">回到顶部</a>
       </div>
     </div>
@@ -454,8 +455,8 @@ const homeBody = `
         </div>
       </div>
       <aside class="motto-aside">
-        <h3>关于交流与资料合规说明</h3>
-        <p>本主页聚焦学术研究、行业分析、社会调研、学生工作与公开报道的真实记录。出于隐私与机构合规保护，未在公开页面展示手机号、学号、证书编号或实习机构未公开内部底稿。如用于升学申请、研究交流或实习合作，欢迎通过正式渠道索取完整简历与论文复现说明。</p>
+        <h3>开源代码与资料合规说明</h3>
+        <p>数模国赛/美赛全套源码、AI 专利测度工具箱、量化与网络建模脚本及苏南交互式数据看板均已公开托管于 <a class="text-link" style="min-height: auto;" href="https://github.com/WU-rxj" target="_blank" rel="noopener noreferrer">GitHub（@WU-rxj）↗</a>。出于隐私与合规保护，公开页面与代码库均不展示个人手机号、学号、证书编号及商业数据库原始导出文件。</p>
       </aside>
     </div>
   </section>
@@ -563,6 +564,75 @@ const projectsBody = `
           <a class="text-link" href="coursework.html">课程习作归档（${courseworkProjects.length}）</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section section-band" id="opensource" aria-labelledby="os-title">
+    <div class="shell">
+      <div class="section-head">
+        <div>
+          <h2 id="os-title">GitHub 开源代码仓库与交互成果</h2>
+          <p>所有公开仓库均已清洗本地路径并剔除敏感数据与商业原始库，支持直接查阅源码、图表与论文成品。</p>
+        </div>
+        <a class="text-link" href="https://github.com/WU-rxj" target="_blank" rel="noopener noreferrer">访问 GitHub 主页（@WU-rxj）↗</a>
+      </div>
+      <div class="repo-grid">
+        <a class="repo-card" href="https://github.com/WU-rxj/mathematical-modeling-portfolio" target="_blank" rel="noopener noreferrer">
+          <div class="repo-card-head">
+            <span class="badge badge-signal">数模全集</span>
+            <span class="mono" style="font-size: 0.78rem; color: var(--muted);">Python · 32 脚本</span>
+          </div>
+          <h3>mathematical-modeling-portfolio</h3>
+          <p>2025 全国数模国赛省一（18 脚本 + 18 图 + 数据）、2026 美赛 C 题 HM（完整 26 页论文与 MCMC/PL 代码）及 2025 美赛 C 题代码。</p>
+          <span class="card-cta">打开仓库 ↗</span>
+        </a>
+        <a class="repo-card" href="https://github.com/WU-rxj/patent-innovation-metrics" target="_blank" rel="noopener noreferrer">
+          <div class="repo-card-head">
+            <span class="badge">科研测度</span>
+            <span class="mono" style="font-size: 0.78rem; color: var(--muted);">Python · 25 脚本</span>
+          </div>
+          <h3>patent-innovation-metrics</h3>
+          <p>《经济评论》录用与香樟 Seminar 论文配套沉淀的 AI/数字专利 CD 颠覆性指数、KI 攻坚指数与 PageRank 影响力测度纯代码工具箱。</p>
+          <span class="card-cta">打开仓库 ↗</span>
+        </a>
+        <a class="repo-card" href="https://github.com/WU-rxj/quant-and-network-finance" target="_blank" rel="noopener noreferrer">
+          <div class="repo-card-head">
+            <span class="badge">量化计量</span>
+            <span class="mono" style="font-size: 0.78rem; color: var(--muted);">Python · 17 脚本</span>
+          </div>
+          <h3>quant-and-network-finance</h3>
+          <p>收录 GARCH–Copula 数字与传统板块相依性全流程管线（含 4 图 16 表），以及基于三类经济关联网络的股票双层排序预测源码。</p>
+          <span class="card-cta">打开仓库 ↗</span>
+        </a>
+        <a class="repo-card" href="https://github.com/WU-rxj/sunan-manufacturing-digital-survey" target="_blank" rel="noopener noreferrer">
+          <div class="repo-card-head">
+            <span class="badge badge-warm">特等奖调研</span>
+            <span class="mono" style="font-size: 0.78rem; color: var(--muted);">HTML · PDF</span>
+          </div>
+          <h3>sunan-manufacturing-digital-survey</h3>
+          <p>第二届调研大赛特等奖成果库：含苏南制造业交互式数据看板（支持<strong style="color: var(--accent);">主站直接在线体验</strong>）、300 DPI 可视化长图、政策与企业建议书。</p>
+          <span class="card-cta">打开仓库 ↗</span>
+        </a>
+        <a class="repo-card" href="https://github.com/WU-rxj/cs-and-econ-foundations" target="_blank" rel="noopener noreferrer">
+          <div class="repo-card-head">
+            <span class="badge">工程基础</span>
+            <span class="mono" style="font-size: 0.78rem; color: var(--muted);">Python · Vue 3</span>
+          </div>
+          <h3>cs-and-econ-foundations</h3>
+          <p>本科计算机与金融基础代码精选：涵盖 UC Berkeley CS61A、DCF 现金流估值 Notebook、Vue 3 + Pinia Todo 应用、Kaggle 与数据分析练习。</p>
+          <span class="card-cta">打开仓库 ↗</span>
+        </a>
+        <a class="repo-card" href="sunan-dashboard.html" target="_blank" rel="noopener noreferrer">
+          <div class="repo-card-head">
+            <span class="badge badge-warm">在线交互</span>
+            <span class="mono" style="font-size: 0.78rem; color: var(--muted);">Live Demo</span>
+          </div>
+          <h3>苏南制造业交互式数据看板</h3>
+          <p>无需安装，直接在浏览器体验 17 企 + 3 机构案例筛选、实测/规划/重构三口径核查，以及四类数字化转型模式自诊断器。</p>
+          <span class="card-cta">立即在线体验 ↗</span>
+        </a>
+      </div>
+      <p class="repo-note-bar">说明：独立工作论文《金融科技监管沙盒与企业 AI 突破式创新》的 Stata / Python / R 跨语言审稿复现包现托管于 GitHub 私有仓库，待 2027 国家级大创结项与期刊外审稳定后统一开放访问。</p>
     </div>
   </section>
 `;
@@ -1397,6 +1467,19 @@ for (const project of allCaseItems) {
     ? `<p class="coursework-banner">归档性质说明：本页记录的是本科专业课程大作业与课堂汇报练习，作为学业过程的补充参考，不属于主站正式科研论文或机构实习成果。</p>`
     : '';
 
+  const repoLinksHtml = project.links?.length
+    ? `<div class="actions" style="margin-top: 1.25rem;">${project.links
+        .map(
+          (lk) =>
+            `<a class="${lk.primary ? 'btn' : 'btn btn-outline'}" href="${esc(lk.url)}" target="_blank" rel="noopener noreferrer">${esc(lk.label)} ↗</a>`
+        )
+        .join('')}</div>`
+    : '';
+
+  const repoNoteHtml = project.repoNote
+    ? `<p class="repo-note-bar">${esc(project.repoNote)}</p>`
+    : '';
+
   const caseBody = `
     <article>
       <header class="case-hero">
@@ -1408,6 +1491,8 @@ for (const project of allCaseItems) {
               <h1>${esc(project.title)}</h1>
               <p class="lead">${esc(project.description)}</p>
               ${project.tags?.length ? `<div class="tag-row" style="margin-top: 1.1rem;">${project.tags.map((t) => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
+              ${repoLinksHtml}
+              ${repoNoteHtml}
               ${courseworkNotice}
             </div>
             ${coverHtml}

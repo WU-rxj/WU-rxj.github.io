@@ -2692,6 +2692,69 @@ input::placeholder {
   padding-top: 0.25rem;
 }
 
+/* Open-Source GitHub Repositories Showcase Grid */
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+.repo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.25rem 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  text-decoration: none;
+  transition: border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+
+.repo-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.repo-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.repo-card h3 {
+  font-family: var(--mono);
+  font-size: 0.96rem;
+  font-weight: 680;
+  color: var(--ink);
+  word-break: break-word;
+}
+
+.repo-card p {
+  font-size: 0.9rem;
+  color: var(--text);
+  line-height: 1.66;
+}
+
+.repo-card .card-cta {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  font-size: 0.86rem;
+}
+
+.repo-note-bar {
+  margin-top: 1rem;
+  padding: 0.78rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-subtle);
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
 /* ==========================================================================
    Responsive Breakpoints (1024px, 960px, 768px, 480px)
    ========================================================================== */
@@ -2714,6 +2777,7 @@ input::placeholder {
   .moments-grid,
   .campus-gallery,
   .cert-grid,
+  .repo-grid,
   .honors-grid,
   .direction-grid,
   .skills-grid,
@@ -2794,6 +2858,7 @@ input::placeholder {
   .role-grid,
   .campus-gallery,
   .cert-grid,
+  .repo-grid,
   .viz-grid,
   .honors-grid,
   .direction-grid,
